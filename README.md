@@ -1,5 +1,9 @@
 <p align="center"><img src="assets/logo/diwan-database.svg" alt="Diwan Database logo" width="128"></p>
 
+> **Moved.** The Diwan Database docs now live in [diwan-dev/diwan-docs](https://github.com/diwan-dev/diwan-docs),
+> the one docs repository for every Diwan package, under `docs/<lang>/database/`. This repository is
+> archived and read-only. It keeps the older doc versions on the branches `v0.4` and `v0.5`.
+
 # diwan-database-docs
 
 Documentation for [Diwan Database](https://github.com/aristonis/diwan-database), a database layer
